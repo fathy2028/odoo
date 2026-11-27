@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <record id="estate_property_tag_cozy" model="estate.property.tag">
+        <field name="name">Cozy</field>
+        <field name="color">1</field>
+    </record>
+
+    <record id="estate_property_tag_renovated" model="estate.property.tag">
+        <field name="name">Renovated</field>
+        <field name="color">2</field>
+    </record>
+
+    <record id="estate_property_tag_furnished" model="estate.property.tag">
+        <field name="name">Furnished</field>
+        <field name="color">3</field>
+    </record>
+
+    <record id="estate_property_tag_near_school" model="estate.property.tag">
+        <field name="name">Near School</field>
+        <field name="color">4</field>
+    </record>
+
+    <record id="estate_property_tag_sea_view" model="estate.property.tag">
+        <field name="name">Sea View</field>
+        <field name="color">5</field>
+    </record>
+
+</odoo>
