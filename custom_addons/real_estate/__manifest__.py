@@ -16,6 +16,11 @@
         'views/estate_property_views.xml',
         'views/estate_menus.xml',
     ],
+    'assets': {
+        'web.assets_backend': [
+            'real_estate/static/src/css/property.css',
+        ],
+    },
     'application': True,
     'installable': True,
     'license': 'LGPL-3',
