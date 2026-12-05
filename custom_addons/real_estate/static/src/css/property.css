@@ -2,7 +2,9 @@
 
 .header_theme table thead > tr > th
 {
-    background-color: #E6E6FA !important;
+    /* "background", not "background-color": Odoo 20 paints the header with a
+       linear-gradient (a background image) that would cover a plain colour */
+    background: #E6E6FA !important;
     color: #51414F !important;
 }
 
