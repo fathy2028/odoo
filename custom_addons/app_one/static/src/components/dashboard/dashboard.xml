@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="app_one.PropertyDashboard">
+        <div class="o_action p-4">
+            <h1>Property Dashboard</h1>
+            <p class="fs-4">Total properties: <strong t-out="this.state.total"/></p>
+            <div>
+                <button class="btn btn-primary" t-on-click="this.increment">Click me</button>
+            </div>
+            <p class="mt-3">You clicked <strong t-out="this.state.clicks"/> times.</p>
+        </div>
+    </t>
+</templates>

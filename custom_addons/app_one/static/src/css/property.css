@@ -1,0 +1,14 @@
+.header_theme table thead > tr > th
+{
+    background: #E6E6FA !important;
+    color: #51414F !important;
+}
+.header_theme table
+{
+    text-align: center !important;
+}
+
+.header_theme table thead > tr > th:nth-child(2)
+{
+    width: 250px !important;
+}

@@ -1,0 +1,71 @@
+<odoo>
+    <record id="property_list_view" model="ir.ui.view">
+        <field name="name">property.list.view</field>
+        <field name="model">property</field>
+        <field name="arch" type="xml">
+            <list class="header_theme">
+                <field name="name"/>
+                <field name="description"/>
+                <field name="postcode"/>
+                <field name="garage"/>
+                <field name="garage_orientation" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="property_view_form" model="ir.ui.view">
+        <field name="name">property form</field>
+        <field name="model">property</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <field name="state" widget="statusbar" options="{'clickable': 1}"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1>
+                            <field name="name"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="General Info.">
+                            <field name="date_availability"/>
+                            <field name="selling_price"/>
+                            <field name="description"/>
+                            <field name="postcode"/>
+                        </group>
+                        <group string="Additional Info.">
+                            <field name="bedrooms"/>
+                            <field name="garage"/>
+                            <field name="garage_orientation"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="property_search_view" model="ir.ui.view">
+        <field name="name">property search</field>
+        <field name="model">property</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="postcode"/>
+                <field name="name"/>
+                <filter name="is_garden" string="With Garden" domain="[('garden', '=', True)]"/>
+                <filter name="is_not_garage" string="Without Garage" domain="[('garage', '=', False)]"/>
+                <filter name="group_garden" string="Garden" context="{'group_by': 'garden'}"/>
+                <filter name="group_garage" string="Garage" context="{'group_by': 'garage'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="property_action_window" model="ir.actions.act_window">
+        <field name="name">Properties</field>
+        <field name="res_model">property</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="property_menu_item" name="Properties"
+              parent="properties_menu" action="property_action_window"/>
+</odoo>
